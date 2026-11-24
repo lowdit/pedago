@@ -1,0 +1,25 @@
+pedago-programme: Programme
+pedago-progress-label: 0 pages validées sur {{ .Count }}
+pedago-state-todo: À faire
+pedago-state-done: Terminé
+pedago-chapter-list: Chapitres du module
+pedago-start: Commencer
+pedago-resume: Reprendre
+pedago-finished: Parcours terminé — revoir le programme
+pedago-print: Imprimer ma progression
+pedago-reset: Effacer ma progression
+pedago-validate: J’ai terminé cette page
+pedago-validate-done: Page terminée
+pedago-prev: Précédent
+pedago-next: Suivant
+pedago-quiz-submit: Corriger
+pedago-quiz-empty: Choisis une réponse avant de corriger.
+pedago-quiz-correct: Correct.
+pedago-quiz-wrong: À revoir.
+pedago-quiz-picked: Réponse choisie
+pedago-quiz-expected: Réponse attendue
+pedago-about-duration: Durée indicative
+pedago-storage-note: "Ta progression reste sur cet appareil (navigateur local) : rien n'est envoyé."
+pedago-chapter-nav: Navigation du chapitre
+pedago-retenir-label: À retenir
+pedago-note-label: Note

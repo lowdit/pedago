@@ -1,0 +1,34 @@
+{{ define "main" }}
+<section class="pedago-home">
+  <header class="minigo-page-header">
+    <h1>{{ .Title }}</h1>
+    {{ with .Description }}<p class="minigo-desc">{{ . }}</p>{{ end }}
+  </header>
+  {{ with .Content }}<div class="minigo-intro">{{ . }}</div>{{ end }}
+
+  {{- $section := site.Params.pedago.section | default "parcours" -}}
+  {{- $root := site.GetPage (printf "/%s" $section) -}}
+  {{- if $root -}}
+    {{- $data := partialCached "pedago/pages.html" $root $root.Path -}}
+    <div data-pedago-root data-pedago-page="" data-pedago-total="{{ len $data.flat }}" data-pedago-store="{{ site.Params.pedago.store | default "" }}" hidden></div>
+    <ul class="pedago-home__modules">
+      {{- range $entry := $data.modules -}}
+      <li class="pedago-home__module">
+        <a href="{{ $entry.module.RelPermalink }}">
+          <strong>{{ $entry.module.LinkTitle }}</strong>
+          <span>{{ len $entry.chapters }} chapitres</span>
+        </a>
+      </li>
+      {{- end -}}
+    </ul>
+    <div class="pedago-actions">
+      <a class="pedago-btn" href="{{ $root.RelPermalink }}">Voir le parcours</a>
+      {{- if gt (len $data.flat) 0 -}}
+      <a class="pedago-btn pedago-btn--ghost" data-pedago-resume href="{{ (index $data.flat 0).RelPermalink }}">Commencer</a>
+      {{- end -}}
+    </div>
+  {{- end -}}
+</section>
+{{ end }}
+{{ define "script" }}{{ partial "pedago/js.html" . }}{{ end }}
+{{ define "head" }}{{ partial "pedago/css.html" . }}{{ end }}

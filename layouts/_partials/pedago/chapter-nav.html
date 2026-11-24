@@ -1,0 +1,25 @@
+{{- /* Navigation précédente/suivante + bouton de validation d'un chapitre. */ -}}
+{{- $ctx := . -}}
+{{- $section := site.Params.pedago.section | default "parcours" -}}
+{{- $root := site.GetPage (printf "/%s" $section) -}}
+{{- $prev := "" -}}{{- $next := "" -}}{{- $idx := -1 -}}
+{{- if $root -}}
+  {{- $data := partialCached "pedago/pages.html" $root $root.Path -}}
+  {{- range $i, $p := $data.flat -}}{{- if eq $p.RelPermalink $ctx.RelPermalink -}}{{- $idx = $i -}}{{- end -}}{{- end -}}
+  {{- if ge $idx 0 -}}
+    {{- if gt $idx 0 -}}{{- $prev = (index $data.flat (sub $idx 1)) -}}{{- end -}}
+    {{- if lt (add $idx 1) (len $data.flat) -}}{{- $next = (index $data.flat (add $idx 1)) -}}{{- end -}}
+  {{- end -}}
+{{- end -}}
+<nav class="pedago-continue" aria-label="{{ i18n "pedago-chapter-nav" | default "Navigation du chapitre" }}">
+  {{- with $prev -}}
+  <a class="pedago-continue__link" href="{{ .RelPermalink }}" rel="prev">{{ i18n "pedago-prev" | default "Précédent" }} : {{ .LinkTitle }}</a>
+  {{- end -}}
+  {{- with $next -}}
+  <a class="pedago-continue__link" href="{{ .RelPermalink }}" rel="next">{{ i18n "pedago-next" | default "Suivant" }} : {{ .LinkTitle }}</a>
+  {{- end -}}
+</nav>
+<div class="pedago-validate">
+  <button type="button" class="pedago-validate__btn" data-pedago-validate>{{ i18n "pedago-validate" | default "J’ai terminé cette page" }}</button>
+  <p class="pedago-validate__feedback" aria-live="polite"></p>
+</div>

@@ -1,0 +1,28 @@
+{{- /* Rail de progression + sommaire du parcours. */ -}}
+{{- $ctx := . -}}
+{{- $section := site.Params.pedago.section | default "parcours" -}}
+{{- $root := site.GetPage (printf "/%s" $section) -}}
+{{- if $root -}}
+{{- $data := partialCached "pedago/pages.html" $root $root.Path -}}
+<nav class="pedago-rail__nav" aria-labelledby="pedago-rail-heading">
+  <h2 class="pedago-rail__heading" id="pedago-rail-heading">{{ i18n "pedago-programme" | default "Programme" }}</h2>
+  <div class="pedago-progress" data-pedago-total="{{ $data.total }}">
+    <div class="pedago-progress__track" aria-hidden="true"><div class="pedago-progress__fill"></div></div>
+    <p class="pedago-progress__label" aria-live="polite" data-pedago-progress-label>0 pages validées sur {{ $data.total }}</p>
+  </div>
+  <ol class="pedago-steps">
+    {{- range $entry := $data.modules -}}
+    <li class="pedago-step pedago-step--module{{ if eq $entry.module.RelPermalink $ctx.RelPermalink }} pedago-step--current{{ end }}" data-pedago-module>
+      <a class="pedago-step__module" href="{{ $entry.module.RelPermalink }}"{{ if eq $entry.module.RelPermalink $ctx.RelPermalink }} aria-current="page"{{ end }}>{{ $entry.module.LinkTitle }}</a>
+      <ol class="pedago-steps__chapters">
+        {{- range $chapter := $entry.chapters -}}
+        <li class="pedago-step pedago-step--chapter">
+          <a class="pedago-step__chapter" data-pedago-id="{{ $chapter.File.Path }}" href="{{ $chapter.RelPermalink }}"{{ if eq $chapter.RelPermalink $ctx.RelPermalink }} aria-current="page"{{ end }}>{{ $chapter.LinkTitle }}</a>
+        </li>
+        {{- end -}}
+      </ol>
+    </li>
+    {{- end -}}
+  </ol>
+</nav>
+{{- end -}}

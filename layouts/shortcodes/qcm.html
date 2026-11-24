@@ -1,0 +1,28 @@
+{{- $n := add (int (default 0 ($.Page.Store.Get "pedagoQuizCount"))) 1 -}}
+{{- $.Page.Store.Set "pedagoQuizCount" $n -}}
+{{- $q := .Get "question" -}}
+{{- $answer := int (default 1 (.Get "answer")) -}}
+{{- $explication := .Get "explication" -}}
+{{- $options := slice -}}
+{{- $raw := trim .Inner "\n " -}}
+{{- range $line := split $raw "\n" -}}
+  {{- $t := trim $line " \t" -}}
+  {{- if $t -}}{{- $t = strings.TrimPrefix "- " $t -}}{{- $options = $options | append $t -}}{{- end -}}
+{{- end -}}
+<form class="pedago-quiz" data-pedago-quiz="{{ $n }}" data-answer="{{ $answer }}" onsubmit="return false">
+  <fieldset class="pedago-quiz__fieldset">
+    <legend class="pedago-quiz__legend">{{ $q }}</legend>
+    {{- range $index, $opt := $options -}}
+      <div class="pedago-option">
+        <input class="pedago-option__input" type="radio" id="pedago-q{{ $n }}-{{ add $index 1 }}" name="pedago-q{{ $n }}" value="{{ add $index 1 }}">
+        <label class="pedago-option__label" for="pedago-q{{ $n }}-{{ add $index 1 }}">{{ $opt | $.Page.RenderString (dict "display" "inline") }}</label>
+        <span class="pedago-option__flag"></span>
+      </div>
+    {{- end -}}
+    <div class="pedago-quiz__footer">
+      <button type="submit" class="pedago-quiz__submit">{{ i18n "pedago-quiz-submit" | default "Corriger" }}</button>
+      {{- with $explication -}}<p class="pedago-quiz__explication" hidden>{{ . }}</p>{{- end -}}
+      <p class="pedago-quiz__feedback" aria-live="polite"></p>
+    </div>
+  </fieldset>
+</form>

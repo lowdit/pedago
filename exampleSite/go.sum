@@ -1,0 +1,4 @@
+github.com/lowdit/minigo v0.5.0 h1:1fxZouthUYnqeD+l0550RtwBFolUh+7SJRo6eHxchCo=
+github.com/lowdit/minigo v0.5.0/go.mod h1:8RcWRRABsp6yo/7qgU4FKgArE76nRoiU+Bbe9PbBYnU=
+github.com/lowdit/sligo v0.3.3 h1:QrUNzYZr338+DTzPRcphMX1LJaGI3K48m5+0EnF54iA=
+github.com/lowdit/sligo v0.3.3/go.mod h1:alcCCPwHYmmdgKoNYpJkwo5Xs3Q3tKlAmqqsIn0jGdE=
