@@ -4,11 +4,11 @@
 {{- $root := site.GetPage (printf "/%s" $section) -}}
 {{- $isHome := eq $ctx.RelPermalink $root.RelPermalink -}}
 {{- if $isHome -}}
-  <header class="minigo-page-header">
+  <header class="lowdit-page-header">
     <h1>{{ $ctx.Title }}</h1>
-    {{ with $ctx.Description }}<p class="minigo-desc">{{ . }}</p>{{ end }}
+    {{ with $ctx.Description }}<p class="lowdit-desc">{{ . }}</p>{{ end }}
   </header>
-  {{ with $ctx.Content }}<div class="minigo-intro">{{ . }}</div>{{ end }}
+  {{ with $ctx.Content }}<div class="lowdit-intro">{{ . }}</div>{{ end }}
   {{ with $ctx.Params.duration }}<p class="pedago-about">{{ i18n "pedago-about-duration" | default "Durée indicative" }} : {{ . }}</p>{{ end }}
   <div class="pedago-actions">
     <a class="pedago-btn" data-pedago-resume href="{{ (index (partialCached "pedago/pages.html" $root $root.Path).flat 0).RelPermalink }}">{{ i18n "pedago-start" | default "Commencer" }}</a>
@@ -17,11 +17,11 @@
   </div>
   <p class="pedago-note pedago-storage-note">{{ i18n "pedago-storage-note" | default "Ta progression reste sur cet appareil (navigateur local)." }}</p>
 {{- else -}}
-  <header class="minigo-page-header">
+  <header class="lowdit-page-header">
     <h1>{{ $ctx.Title }}</h1>
-    {{ with $ctx.Description }}<p class="minigo-desc">{{ . }}</p>{{ end }}
+    {{ with $ctx.Description }}<p class="lowdit-desc">{{ . }}</p>{{ end }}
   </header>
-  {{ with $ctx.Content }}<div class="minigo-intro">{{ . }}</div>{{ end }}
+  {{ with $ctx.Content }}<div class="lowdit-intro">{{ . }}</div>{{ end }}
   <h2 class="pedago-module-chapters__title">{{ i18n "pedago-chapter-list" | default "Chapitres du module" }}</h2>
   <ol class="pedago-module-chapters">
     {{- range $ctx.Pages.ByWeight -}}
