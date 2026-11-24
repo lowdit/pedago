@@ -1,0 +1,6 @@
+{{- $title := .Get "title" | default "Étape" -}}
+{{- $viz := .Get "viz" | default "1" -}}
+<section class="pedago-scrolly__step" data-viz="{{ $viz }}">
+  <h3 class="pedago-scrolly__step-title">{{ $title }}</h3>
+  <div class="pedago-scrolly__step-body">{{ .Inner | .Page.RenderString (dict "display" "block") }}</div>
+</section>

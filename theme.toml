@@ -1,0 +1,10 @@
+name = "pedago"
+license = "MIT"
+licenselink = "https://github.com/lowdit/pedago/blob/main/LICENSE.md"
+description = "Parcours e-learning successif : menu de progression, chapitres défilants, questions corrigées, validation et récapitulatif — empilé sur minigo."
+homepage = "https://github.com/lowdit/pedago"
+tags = ["formation", "e-learning", "minigo"]
+features = ["Progression locale", "QCM corrigés", "Menu de parcours"]
+[author]
+    name = "Bertrand Keller"
+    homepage = "https://bertrandkeller.info"

@@ -1,0 +1,2 @@
+# Production / CI : thèmes tirés comme modules Hugo depuis GitHub.
+theme = ["github.com/lowdit/pedago", "github.com/lowdit/minigo", "github.com/lowdit/sligo"]

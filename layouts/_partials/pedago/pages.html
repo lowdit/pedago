@@ -1,0 +1,10 @@
+{{- /* Liste ordonnée des modules et des chapitres d'un parcours. */ -}}
+{{- $root := . -}}
+{{- $modules := slice -}}
+{{- $flat := slice -}}
+{{- range $module := where $root.Pages.ByWeight "Kind" "section" -}}
+  {{- $chapters := where $module.Pages.ByWeight "Kind" "page" -}}
+  {{- $modules = $modules | append (dict "module" $module "chapters" $chapters) -}}
+  {{- range $chapter := $chapters -}}{{- $flat = $flat | append $chapter -}}{{- end -}}
+{{- end -}}
+{{- return (dict "modules" $modules "flat" $flat "total" (len $flat)) -}}

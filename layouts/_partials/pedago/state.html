@@ -1,0 +1,8 @@
+{{- /* État du parcours pour pedago.js : page id, quiz requis, clé de stockage. */ -}}
+{{- $section := site.Params.pedago.section | default "parcours" -}}
+{{- $store := site.Params.pedago.store | default "" -}}
+{{- $id := "" -}}
+{{- if eq .Kind "page" -}}{{ with .File }}{{ $id = .Path }}{{ end }}{{ end -}}
+{{- $quiz := "" -}}
+{{- if and (eq .Kind "page") (.Params.quizRequired | default false) }}{{ $quiz = "true" }}{{ end -}}
+{{- return (dict "id" $id "quiz" $quiz "store" $store) -}}

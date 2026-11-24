@@ -1,0 +1,9 @@
+{{- $src := .Get "src" -}}
+{{- $title := .Get "title" | default "Présentation" -}}
+<div class="pedago-presentation-viewer">
+  <p class="pedago-presentation-viewer__back"><a href="{{ .Page.RelPermalink }}">← Retour au chapitre</a></p>
+  <div class="pedago-presentation-viewer__frame">
+    <iframe src="{{ $src }}" title="{{ $title }}" loading="lazy" allowfullscreen></iframe>
+  </div>
+  <p class="pedago-presentation-viewer__hint">Navigation dans la présentation : flèches du clavier. <a href="{{ $src }}" target="_blank" rel="noopener">Ouvrir en plein écran</a>.</p>
+</div>

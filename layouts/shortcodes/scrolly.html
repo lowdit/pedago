@@ -1,0 +1,16 @@
+{{- $title := .Get "title" | default "Séquence" -}}
+{{- $summary := .Get "summary" -}}
+<div class="pedago-scrolly" data-pedago-scrolly role="region" aria-labelledby="{{ .Ordinal }}-scrolly-title">
+  <h2 class="pedago-scrolly__title" id="{{ .Ordinal }}-scrolly-title">{{ $title }}</h2>
+  {{- with $summary -}}
+    <p class="pedago-scrolly__summary">{{ . }}</p>
+  {{- end -}}
+  <div class="pedago-scrolly__layout">
+    <div class="pedago-scrolly__stage" aria-hidden="true">
+      {{ partial "pedago/scrolly-figure.html" . }}
+    </div>
+    <div class="pedago-scrolly__track">
+      {{ .Inner | .Page.RenderString (dict "display" "block") }}
+    </div>
+  </div>
+</div>

@@ -1,0 +1,38 @@
+baseURL = ""
+title = "Parcours pédagogique — démo pedago"
+defaultContentLanguage = "fr"
+
+# Dev/`hugo server` : thèmes résolus en local via `themes/` (symlinks).
+# La prod utilise `config/production/hugo.toml` (modules GitHub).
+# pedago d'abord : ses gabarits écran (rail + chapitre) priment,
+# Minigo fournit la coque et le reste des layouts.
+theme = ["pedago", "minigo", "sligo"]
+
+[outputs]
+  home = ["HTML"]
+  section = ["HTML"]
+  page = ["HTML"]
+
+[params.lowdit]
+  logo = "logos/pedago.png"
+  faviconDir = "favicons/pedago"
+  socialImage = "/assets/social/twittercard-default.png"
+  siteProfile = "publisher"
+  view = "publisher"
+  homeEyebrow = "Pedago · parcours"
+  showDate = false
+  showSummary = false
+  showPrintLink = false
+  search = ""
+
+[params.pedago]
+  section = "parcours"
+  store = "pedago-demo"
+
+[[menus.main]]
+  name = "Parcours"
+  url = "/parcours/"
+  weight = 1
+
+[markup.goldmark.renderer]
+  unsafe = true
