@@ -4,7 +4,7 @@
 <div class="pedago-page" data-pedago-root data-pedago-page="{{ $state.id }}" data-pedago-quizrequired="{{ $state.quiz }}" data-pedago-store="{{ $state.store }}">
   {{ partial "pedago/toc.html" . }}
   <article class="pedago-chapter">
-    <header class="minigo-page-header">
+    <header class="lowdit-page-header">
       <nav class="pedago-breadcrumb" aria-label="Fil d'Ariane">
         <a href="{{ (site.GetPage (printf "/%s" (site.Params.pedago.section | default "parcours"))).RelPermalink }}">Parcours</a>
         {{ with .Parent }} › <a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>{{ end }}
@@ -12,7 +12,7 @@
       </nav>
       {{ with .Parent }}<p class="pedago-module-ref"><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></p>{{ end }}
       <h1>{{ .Title }}</h1>
-      {{ with .Description }}<p class="minigo-desc">{{ . }}</p>{{ end }}
+      {{ with .Description }}<p class="lowdit-desc">{{ . }}</p>{{ end }}
       {{- $section := site.Params.pedago.section | default "parcours" -}}
       {{- $root := site.GetPage (printf "/%s" $section) -}}
       {{- if $root -}}
@@ -21,7 +21,7 @@
         {{- if gt $idx 0 -}}<p class="pedago-step-counter">Étape {{ $idx }} sur {{ len $data.flat }}</p>{{- end -}}
       {{- end -}}
     </header>
-    <div class="minigo-body">{{ .Content }}</div>
+    <div class="lowdit-body">{{ .Content }}</div>
     {{ partial "pedago/chapter-nav.html" . }}
   </article>
 </div>

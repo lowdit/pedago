@@ -2,11 +2,11 @@ baseURL = ""
 title = "Parcours pédagogique — démo pedago"
 defaultContentLanguage = "fr"
 
-# Dev/`hugo server` : thèmes résolus en local via `themes/` (symlinks).
-# La prod utilise `config/production/hugo.toml` (modules GitHub).
+# Modules résolus sur les dépôts locaux par bin/hugo.work (aussi pour hugo server).
+# La prod (config/production) garde les versions épinglées par go.mod.
 # pedago d'abord : ses gabarits écran (rail + chapitre) priment,
 # Minigo fournit la coque et le reste des layouts.
-theme = ["pedago", "minigo", "sligo"]
+theme = ["github.com/lowdit/pedago", "github.com/lowdit/minigo", "github.com/lowdit/sligo"]
 
 [outputs]
   home = ["HTML"]
@@ -36,3 +36,7 @@ theme = ["pedago", "minigo", "sligo"]
 
 [markup.goldmark.renderer]
   unsafe = true
+
+[module]
+  # Espace de travail local : minigo, lowdit-kit et les modules du disque.
+  workspace = "../../bin/hugo.work"
