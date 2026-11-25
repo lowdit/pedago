@@ -25,3 +25,8 @@ reçoivent les sites qui suivent `main`. Politique :
 
 - `exampleSite` fonctionne sans minigo : `theme = ["github.com/lowdit/pedago", "github.com/lowdit/sligo", "github.com/lowdit/lowdit-kit"]`.
 
+
+### Corrigé
+
+- `exampleSite` : `view = "none"`. Le modèle `publisher` appartient à repogo,
+  que pedago n'importe pas ; il ne s'appliquait que par accident.
