@@ -6,7 +6,7 @@ defaultContentLanguage = "fr"
 # La prod (config/production) garde les versions épinglées par go.mod.
 # pedago d'abord : ses gabarits écran (rail + chapitre) priment,
 # Minigo fournit la coque et le reste des layouts.
-theme = ["github.com/lowdit/pedago", "github.com/lowdit/minigo", "github.com/lowdit/sligo"]
+theme = ["github.com/lowdit/pedago", "github.com/lowdit/sligo", "github.com/lowdit/lowdit-kit"]
 
 [outputs]
   home = ["HTML"]
@@ -38,5 +38,5 @@ theme = ["github.com/lowdit/pedago", "github.com/lowdit/minigo", "github.com/low
   unsafe = true
 
 [module]
-  # Espace de travail local : minigo, lowdit-kit et les modules du disque.
+  # Espace de travail local : lowdit-kit et les modules du disque.
   workspace = "../../bin/hugo.work"
