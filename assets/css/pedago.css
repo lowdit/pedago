@@ -1,7 +1,7 @@
 /* pedago — composants d'un parcours e-learning.
    Hérite des tokens Lowdit (overgo/prose.css). Ne redéfinit pas la marque. */
 :root {
-  --pedago-done: var(--lowdit-turquoise, #14C6B1);
+  --pedago-done: var(--lowdit-color-highlight);
   --pedago-error: var(--lowdit-coral, #FF5B5B);
   --pedago-radius: var(--lowdit-radius-md, 10px);
   --pedago-radius-sm: var(--lowdit-radius-sm, 6px);

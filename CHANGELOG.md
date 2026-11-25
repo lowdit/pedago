@@ -28,5 +28,7 @@ reçoivent les sites qui suivent `main`. Politique :
 
 ### Corrigé
 
+- `pedago.css` lit les rôles du kit (`--lowdit-color-*`) au lieu de la palette
+  Lowdit : une marque déclinée s'y applique. Même rendu pour Lowdit.
 - `exampleSite` : `view = "none"`. Le modèle `publisher` appartient à repogo,
   que pedago n'importe pas ; il ne s'appliquait que par accident.
