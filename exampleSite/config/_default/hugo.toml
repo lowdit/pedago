@@ -17,9 +17,7 @@ theme = ["github.com/lowdit/pedago", "github.com/lowdit/sligo", "github.com/lowd
   logo = "logos/pedago.png"
   faviconDir = "favicons/pedago"
   socialImage = "/assets/social/twittercard-default.png"
-  siteProfile = "publisher"
-  # Pas de modèle « publisher » : il appartient à repogo, que pedago n'importe pas.
-  view = "none"
+  model = "parcours"
   homeEyebrow = "Pedago · parcours"
   showDate = false
   showSummary = false
