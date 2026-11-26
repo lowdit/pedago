@@ -23,6 +23,10 @@ reçoivent les sites qui suivent `main`. Politique :
 
 ### Ajouté
 
+- **Modèle `parcours` déclaré par pedago** (`hugo.toml`,
+  `[params.lowdit.models.parcours]`, sans feuille de modèle : les styles sont
+  dans `pedago.css`). Le `<body>` ne porte plus `lowdit--model-parcours`, que
+  rien ne lisait.
 - `exampleSite` fonctionne sans minigo : `theme = ["github.com/lowdit/pedago", "github.com/lowdit/sligo", "github.com/lowdit/lowdit-kit"]`.
 
 
