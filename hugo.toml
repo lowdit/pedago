@@ -1,4 +1,2 @@
-# Modèle servi par pedago : rail de progression et chapitres (gabarits du
-# module). Pas de feuille de modèle : les styles sont dans assets/css/pedago.css.
-[params.lowdit.models.parcours]
-  sheet = "none"
+# Modèle servi par pedago (rail de progression et chapitres, gabarits du
+# module ; pas de feuille de modèle) : data/lowdit/modules/pedago.yaml.

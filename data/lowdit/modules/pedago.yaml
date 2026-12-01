@@ -1,0 +1,11 @@
+# Inscription du module dans le kit (lowdit-kit/docs/CSS.md, « Inscription
+# d'un module » ; lu par lowdit/modules). Un site surcharge un réglage par
+# [params.lowdit.models.<modèle>] (sheet, home…), sans recopier ce fichier.
+nom: pedago
+# Régions remplies par ses gabarits : titre du chapitre, contenu, rail de
+# progression (sommaire), pages d'un parcours.
+regions: [ouverture, corps, marge, liste]
+modeles:
+  parcours:
+    # Pas de feuille de modèle : styles propres dans assets/css/pedago.css.
+    feuille: none

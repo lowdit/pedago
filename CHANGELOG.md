@@ -23,6 +23,12 @@ reçoivent les sites qui suivent `main`. Politique :
 
 ### Ajouté
 
+- **Inscription par données** : `data/lowdit/modules/pedago.yaml` (régions
+  remplies, modèle servi et sa feuille), lu par le kit (`lowdit/modules`) ;
+  remplace la table `[params.lowdit.models.*]` de la config du module
+  (`home`, `sheet`). Un site garde la main par `[params.lowdit.models.<m>]`.
+  Rien à migrer côté site.
+
 - **Modèle `parcours` déclaré par pedago** (`hugo.toml`,
   `[params.lowdit.models.parcours]`, sans feuille de modèle : les styles sont
   dans `pedago.css`). Le `<body>` ne porte plus `lowdit--model-parcours`, que
