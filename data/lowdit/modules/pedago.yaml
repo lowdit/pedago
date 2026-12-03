@@ -7,5 +7,13 @@ nom: pedago
 regions: [ouverture, corps, marge, liste]
 modeles:
   parcours:
-    # Pas de feuille de modèle : styles propres dans assets/css/pedago.css.
+    # Pas de feuille de modèle : styles propres dans assets/css/pedago.css,
+    # feuille de page ci-dessous.
     feuille: none
+# Feuille de page (lowdit-kit docs/CSS.md, « Feuilles de page ») : les pages
+# du parcours (type pedago) et l'accueil du module (layouts/_default/index.html).
+feuilles:
+  - feuille: pedago
+    quand: { types: [pedago] }
+  - feuille: pedago
+    quand: { accueil: true }

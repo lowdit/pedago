@@ -9,12 +9,32 @@ reçoivent les sites qui suivent `main`. Politique :
 
 ### Cassé
 
+- **pedago importe lui-même sligo et le kit** (`hugo.toml`,
+  `module.imports`) : un site ne déclare que pedago.
+  Où : un site avec `theme = ["github.com/lowdit/pedago", "github.com/lowdit/sligo", "github.com/lowdit/lowdit-kit"]`.
+  Migrer : `theme = "github.com/lowdit/pedago"` (l'ancienne liste marche
+  encore, elle est redondante).
+- **`pedago.css` déclarée** (`data/lowdit/modules/pedago.yaml`, `feuilles` :
+  pages `type: pedago` et accueil), chargée par le kit dans la feuille de
+  page ; partial `pedago/css.html` supprimé.
+  Où : un gabarit de site qui appelait `partial "pedago/css.html"`.
+  Migrer : retirer l'appel ; un gabarit propre déclare la feuille par
+  `lowdit: { feuilles: [pedago] }` ou un `type: pedago`.
+
+### Corrigé
+
+- **`pedago.css` : bloc orphelin retiré** (déclarations sans sélecteur et
+  `}` de trop, depuis le premier instantané). Hors couche, il faisait
+  ignorer la règle suivante, `.pedago-step-counter`, qui s'applique
+  désormais (« Étape n sur N » plus petit, atténué, gras) ; dans une
+  couche CSS, ce `}` fermait la couche et sortait la fin du fichier de la
+  cascade.
+
 - **Plus de copies de la marque dans pedago** (jetons, base, composants, vues,
   partials de coque) : elles sont servies par `lowdit-kit`.
   Où : un site qui charge pedago **sans** `lowdit-kit` ni minigo.
-  Migrer : ajouter le kit en dernier dans la liste des thèmes,
-  `theme = ["github.com/lowdit/pedago", "github.com/lowdit/sligo", "github.com/lowdit/lowdit-kit"]`
-  (ou garder minigo, qui l'apporte).
+  Migrer : `theme = "github.com/lowdit/pedago"` (pedago importe le kit,
+  ci-dessus).
 - **Classes `minigo-*` renommées `lowdit-*`** dans les gabarits (4 classes,
   correspondance 1:1).
   Où : CSS ou JS d'un site qui cible `.minigo-*`. Pas d'erreur au build : le

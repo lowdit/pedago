@@ -1,2 +1,12 @@
 # Modèle servi par pedago (rail de progression et chapitres, gabarits du
 # module ; pas de feuille de modèle) : data/lowdit/modules/pedago.yaml.
+
+# Le module marche seul (C1) : il importe lui-même ce dont il dépend. Un site
+# ne déclare que pedago. sligo rend les présentations intégrées dans un
+# parcours (shortcode `presentation`, pages `type: presentation`) ; le kit
+# fournit la coque. Ordre = priorité : pedago, puis sligo, puis le kit.
+[module]
+  [[module.imports]]
+    path = "github.com/lowdit/sligo"
+  [[module.imports]]
+    path = "github.com/lowdit/lowdit-kit"
