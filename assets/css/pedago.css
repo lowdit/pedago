@@ -137,13 +137,6 @@
 .pedago-home__module a:hover { border-color: var(--lowdit-color-link); }
 .pedago-home__module strong { display: block; margin-bottom: 0.25rem; }
 .pedago-home__module span { font-size: 0.85rem; color: var(--lowdit-color-text-muted); }
-  min-width: 0;
-  background: var(--lowdit-color-surface);
-  border: 1px solid var(--lowdit-color-line);
-  border-radius: var(--pedago-radius);
-  padding: 1.5rem 1.6rem;
-  box-shadow: 0 1px 2px rgba(11, 37, 69, 0.06);
-}
 .pedago-step-counter {
   margin: 0.35rem 0 0;
   font-size: 0.85rem;

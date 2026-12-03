@@ -4,9 +4,8 @@ defaultContentLanguage = "fr"
 
 # Modules résolus sur les dépôts locaux par bin/hugo.work (aussi pour hugo server).
 # La prod (config/production) garde les versions épinglées par go.mod.
-# pedago d'abord : ses gabarits écran (rail + chapitre) priment,
-# Minigo fournit la coque et le reste des layouts.
-theme = ["github.com/lowdit/pedago", "github.com/lowdit/sligo", "github.com/lowdit/lowdit-kit"]
+# Un seul thème (C1) : pedago importe lui-même sligo et le kit.
+theme = "github.com/lowdit/pedago"
 
 [outputs]
   home = ["HTML"]

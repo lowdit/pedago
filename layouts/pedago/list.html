@@ -1,4 +1,3 @@
-{{ define "head" }}{{ partial "pedago/css.html" . }}{{ end }}
 {{ define "main" }}
 {{- $state := partial "pedago/state.html" . -}}
 <div class="pedago-page" data-pedago-root data-pedago-page="{{ $state.id }}" data-pedago-quizrequired="{{ $state.quiz }}" data-pedago-store="{{ $state.store }}">
