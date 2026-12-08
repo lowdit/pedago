@@ -287,7 +287,10 @@
 .pedago-presentation-card__badge { display: inline-block; font-size: 0.78rem; font-weight: 700; color: var(--lowdit-color-surface); background: var(--lowdit-color-link); padding: 0.15rem 0.5rem; border-radius: 999px; margin-bottom: 0.4rem; }
 .pedago-presentation-card__title { display: block; font-weight: 700; font-size: 1.05rem; margin-bottom: 0.2rem; }
 .pedago-presentation-card__meta { display: block; font-size: 0.85rem; color: var(--lowdit-color-text-muted); }
-.pedago-bilan { margin: 1.5rem 0; padding: 1.2rem 1.3rem; background: var(--lowdit-color-surface); border: 1px solid var(--lowdit-color-line); border-radius: var(--pedago-radius); }
+/* Marge haute seulement hors premier enfant : la prose du kit la met à 0 au premier enfant
+   (couche base) ; une marge posée ici la battrait en mode `couches`. */
+.pedago-bilan { margin-block: 0 1.5rem; margin-inline: 0; padding: 1.2rem 1.3rem; background: var(--lowdit-color-surface); border: 1px solid var(--lowdit-color-line); border-radius: var(--pedago-radius); }
+.pedago-bilan:not(:first-child) { margin-block-start: 1.5rem; }
 .pedago-bilan__list { list-style: none; margin: 0.75rem 0; padding: 0; }
 .pedago-bilan__list li { padding: 0.3rem 0; border-bottom: 1px solid var(--lowdit-color-line); font-size: 0.95rem; }
 .pedago-bilan__list li:last-child { border-bottom: none; }
