@@ -47,7 +47,7 @@
 .pedago-progress__track {
   height: 6px;
   background: var(--lowdit-color-line);
-  border-radius: 999px;
+  border-radius: var(--lowdit-radius-pill);
   overflow: hidden;
 }
 .pedago-progress__fill {
@@ -59,7 +59,7 @@
 @media (prefers-reduced-motion: reduce) { .pedago-progress__fill { transition: none; } }
 .pedago-progress__label {
   margin: 0.4rem 0 0;
-  font-size: 0.85rem;
+  font-size: var(--lowdit-type-sm-1);
   color: var(--lowdit-color-text-muted);
 }
 
@@ -69,7 +69,7 @@
 .pedago-step__module {
   display: block;
   font-weight: 700;
-  font-size: 0.95rem;
+  font-size: var(--lowdit-type-sm-3);
   padding: 0.3rem 0;
   color: var(--lowdit-color-text);
   text-decoration: none;
@@ -80,7 +80,7 @@
 .pedago-steps__chapters .pedago-step { margin: 0 0 0.15rem; }
 .pedago-step__chapter {
   display: block;
-  font-size: 0.9rem;
+  font-size: var(--lowdit-type-sm-2);
   padding: 0.2rem 0 0.2rem 0.7rem;
   color: var(--lowdit-color-text);
   text-decoration: none;
@@ -104,7 +104,7 @@
   display: inline-block;
   margin-left: 0.35rem;
   padding: 0.05rem 0.45rem;
-  border-radius: 999px;
+  border-radius: var(--lowdit-radius-pill);
   font-size: 0.72rem;
   line-height: 1.6;
   border: 1px solid var(--lowdit-color-line);
@@ -136,16 +136,16 @@
 }
 .pedago-home__module a:hover { border-color: var(--lowdit-color-link); }
 .pedago-home__module strong { display: block; margin-bottom: 0.25rem; }
-.pedago-home__module span { font-size: 0.85rem; color: var(--lowdit-color-text-muted); }
+.pedago-home__module span { font-size: var(--lowdit-type-sm-1); color: var(--lowdit-color-text-muted); }
 .pedago-step-counter {
   margin: 0.35rem 0 0;
-  font-size: 0.85rem;
+  font-size: var(--lowdit-type-sm-1);
   color: var(--lowdit-color-text-muted);
   font-weight: 600;
 }
-.pedago-module-ref { margin: 0 0 0.25rem; font-size: 0.9rem; color: var(--lowdit-color-text-muted); }
+.pedago-module-ref { margin: 0 0 0.25rem; font-size: var(--lowdit-type-sm-2); color: var(--lowdit-color-text-muted); }
 .pedago-module-ref a { color: var(--lowdit-color-text-muted); }
-.pedago-about { font-size: 0.95rem; color: var(--lowdit-color-text-muted); }
+.pedago-about { font-size: var(--lowdit-type-sm-3); color: var(--lowdit-color-text-muted); }
 
 /* Navigation précédente / suivante */
 .pedago-continue { display: flex; flex-wrap: wrap; gap: 0.75rem 1.25rem; margin-top: 2rem; padding-top: 1rem; border-top: 1px solid var(--lowdit-color-line); }
@@ -160,7 +160,7 @@
   background: var(--lowdit-color-link);
   color: var(--lowdit-color-action-foreground);
   font-family: inherit;
-  font-size: 0.95rem;
+  font-size: var(--lowdit-type-sm-3);
   padding: 0.55rem 1rem;
   border-radius: var(--pedago-radius-sm);
   cursor: pointer;
@@ -172,7 +172,7 @@
   border-color: var(--pedago-done);
   color: var(--lowdit-color-text);
 }
-.pedago-validate__feedback { margin: 0; font-size: 0.9rem; color: var(--lowdit-color-text-muted); }
+.pedago-validate__feedback { margin: 0; font-size: var(--lowdit-type-sm-2); color: var(--lowdit-color-text-muted); }
 .pedago-validate__feedback.is-ok { color: var(--lowdit-color-text); }
 
 /* Actions de l'accueil */
@@ -184,7 +184,7 @@
   background: var(--lowdit-color-link);
   color: var(--lowdit-color-action-foreground);
   font-family: inherit;
-  font-size: 0.95rem;
+  font-size: var(--lowdit-type-sm-3);
   padding: 0.55rem 1rem;
   border-radius: var(--pedago-radius-sm);
   cursor: pointer;
@@ -211,7 +211,7 @@
   background: var(--lowdit-color-surface);
   border-radius: 0 var(--pedago-radius-sm) var(--pedago-radius-sm) 0;
 }
-.pedago-retenir__label { margin: 0 0 0.4rem; font-weight: 700; font-size: 0.95rem; color: var(--lowdit-color-link); }
+.pedago-retenir__label { margin: 0 0 0.4rem; font-weight: 700; font-size: var(--lowdit-type-sm-3); color: var(--lowdit-color-link); }
 .pedago-retenir__body { margin: 0; }
 .pedago-note {
   margin: 1.25rem 0;
@@ -220,14 +220,14 @@
   border-radius: var(--pedago-radius-sm);
   background: var(--lowdit-color-surface);
   color: var(--lowdit-color-text-muted);
-  font-size: 0.9rem;
+  font-size: var(--lowdit-type-sm-2);
 }
 .pedago-note__label { margin: 0 0 0.3rem; font-weight: 700; color: var(--lowdit-color-text); }
 .pedago-note__body { margin: 0; }
 .pedago-about { margin: 0.6rem 0 0; }
 .pedago-module-chapters { margin: 0.75rem 0 0; padding-left: 1.25rem; }
 .pedago-module-chapters li { margin: 0.25rem 0; }
-.pedago-storage-note { font-size: 0.85rem; color: var(--lowdit-color-text-muted); }
+.pedago-storage-note { font-size: var(--lowdit-type-sm-1); color: var(--lowdit-color-text-muted); }
 
 /* QCM */
 .pedago-quiz { margin: 1.5rem 0; padding: 1.1rem 1.2rem; background: var(--lowdit-color-surface); border: 1px solid var(--lowdit-color-line); border-radius: var(--pedago-radius); }
@@ -242,13 +242,13 @@
 .pedago-option.is-wrong .pedago-option__flag { color: var(--pedago-error); font-weight: 600; }
 .pedago-option.is-picked { font-weight: 600; }
 .pedago-quiz__footer { margin-top: 0.85rem; display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem 1rem; }
-.pedago-quiz__submit { appearance: none; border: 1px solid var(--lowdit-color-link); background: var(--lowdit-color-link); color: var(--lowdit-color-surface); font-family: inherit; font-size: 0.9rem; padding: 0.45rem 0.9rem; border-radius: var(--pedago-radius-sm); cursor: pointer; }
+.pedago-quiz__submit { appearance: none; border: 1px solid var(--lowdit-color-link); background: var(--lowdit-color-link); color: var(--lowdit-color-surface); font-family: inherit; font-size: var(--lowdit-type-sm-2); padding: 0.45rem 0.9rem; border-radius: var(--pedago-radius-sm); cursor: pointer; }
 .pedago-quiz__submit:hover { opacity: 0.92; }
 .pedago-quiz__submit:focus-visible { outline: 2px solid var(--pedago-focus); outline-offset: 2px; }
-.pedago-quiz__feedback { margin: 0; font-size: 0.9rem; color: var(--lowdit-color-text-muted); }
+.pedago-quiz__feedback { margin: 0; font-size: var(--lowdit-type-sm-2); color: var(--lowdit-color-text-muted); }
 .pedago-quiz__feedback.is-ok { color: var(--lowdit-color-text); }
 .pedago-quiz__feedback.is-ko { color: var(--pedago-error); }
-.pedago-quiz__explication { margin: 0.6rem 0 0; font-size: 0.9rem; color: var(--lowdit-color-text); }
+.pedago-quiz__explication { margin: 0.6rem 0 0; font-size: var(--lowdit-type-sm-2); color: var(--lowdit-color-text); }
 
 /* Focus visible global */
 .pedago-page a:focus-visible,
@@ -270,7 +270,7 @@
   padding: 1.5rem 1.6rem;
   box-shadow: 0 1px 2px rgba(11, 37, 69, 0.06);
 }
-.pedago-breadcrumb { font-size: 0.85rem; color: var(--lowdit-color-text-muted); margin-bottom: 0.6rem; }
+.pedago-breadcrumb { font-size: var(--lowdit-type-sm-1); color: var(--lowdit-color-text-muted); margin-bottom: 0.6rem; }
 .pedago-breadcrumb a { color: var(--lowdit-color-text-muted); }
 .pedago-breadcrumb [aria-current="page"] { color: var(--lowdit-color-text); font-weight: 600; }
 .pedago-presentation-card {
@@ -284,15 +284,15 @@
   color: var(--lowdit-color-text);
 }
 .pedago-presentation-card:hover { background: rgba(91,61,245,0.04); }
-.pedago-presentation-card__badge { display: inline-block; font-size: 0.78rem; font-weight: 700; color: var(--lowdit-color-surface); background: var(--lowdit-color-link); padding: 0.15rem 0.5rem; border-radius: 999px; margin-bottom: 0.4rem; }
+.pedago-presentation-card__badge { display: inline-block; font-size: 0.78rem; font-weight: 700; color: var(--lowdit-color-surface); background: var(--lowdit-color-link); padding: 0.15rem 0.5rem; border-radius: var(--lowdit-radius-pill); margin-bottom: 0.4rem; }
 .pedago-presentation-card__title { display: block; font-weight: 700; font-size: 1.05rem; margin-bottom: 0.2rem; }
-.pedago-presentation-card__meta { display: block; font-size: 0.85rem; color: var(--lowdit-color-text-muted); }
+.pedago-presentation-card__meta { display: block; font-size: var(--lowdit-type-sm-1); color: var(--lowdit-color-text-muted); }
 /* Marge haute seulement hors premier enfant : la prose du kit la met à 0 au premier enfant
    (couche base) ; une marge posée ici la battrait en mode `couches`. */
 .pedago-bilan { margin-block: 0 1.5rem; margin-inline: 0; padding: 1.2rem 1.3rem; background: var(--lowdit-color-surface); border: 1px solid var(--lowdit-color-line); border-radius: var(--pedago-radius); }
 .pedago-bilan:not(:first-child) { margin-block-start: 1.5rem; }
 .pedago-bilan__list { list-style: none; margin: 0.75rem 0; padding: 0; }
-.pedago-bilan__list li { padding: 0.3rem 0; border-bottom: 1px solid var(--lowdit-color-line); font-size: 0.95rem; }
+.pedago-bilan__list li { padding: 0.3rem 0; border-bottom: 1px solid var(--lowdit-color-line); font-size: var(--lowdit-type-sm-3); }
 .pedago-bilan__list li:last-child { border-bottom: none; }
 .pedago-bilan__list .done { color: var(--pedago-done); font-weight: 600; }
 .pedago-bilan__list .todo { color: var(--lowdit-color-text-muted); }
@@ -301,20 +301,20 @@
 .pedago-home__module a { display: block; padding: 1rem 1.1rem; background: var(--lowdit-color-surface); border: 1px solid var(--lowdit-color-line); border-radius: var(--pedago-radius); text-decoration: none; color: var(--lowdit-color-text); box-shadow: 0 1px 2px rgba(11, 37, 69, 0.06); }
 .pedago-home__module a:hover { border-color: var(--lowdit-color-link); }
 .pedago-home__module strong { display: block; margin-bottom: 0.25rem; }
-.pedago-home__module span { font-size: 0.85rem; color: var(--lowdit-color-text-muted); }
+.pedago-home__module span { font-size: var(--lowdit-type-sm-1); color: var(--lowdit-color-text-muted); }
 
 .pedago-presentation-viewer { margin: 1.25rem 0; }
-.pedago-presentation-viewer__back { margin: 0 0 0.6rem; font-size: 0.9rem; }
+.pedago-presentation-viewer__back { margin: 0 0 0.6rem; font-size: var(--lowdit-type-sm-2); }
 .pedago-presentation-viewer__frame { position: relative; width: 100%; padding-bottom: 56.25%; border: 1px solid var(--lowdit-color-line); border-radius: var(--pedago-radius); overflow: hidden; background: var(--lowdit-color-text); }
 .pedago-presentation-viewer__frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
-.pedago-presentation-viewer__hint { font-size: 0.85rem; color: var(--lowdit-color-text-muted); margin-top: 0.5rem; }
+.pedago-presentation-viewer__hint { font-size: var(--lowdit-type-sm-1); color: var(--lowdit-color-text-muted); margin-top: 0.5rem; }
 
 .pedago-presentation-viewer__nav { display: flex; align-items: center; gap: 0.75rem; margin-top: 0.6rem; flex-wrap: wrap; }
-.pedago-presentation-viewer__nav button { appearance: none; border: 1px solid var(--lowdit-color-line); background: var(--lowdit-color-surface); color: var(--lowdit-color-text); font-family: inherit; font-size: 0.85rem; padding: 0.35rem 0.7rem; border-radius: var(--pedago-radius-sm); cursor: pointer; }
+.pedago-presentation-viewer__nav button { appearance: none; border: 1px solid var(--lowdit-color-line); background: var(--lowdit-color-surface); color: var(--lowdit-color-text); font-family: inherit; font-size: var(--lowdit-type-sm-1); padding: 0.35rem 0.7rem; border-radius: var(--pedago-radius-sm); cursor: pointer; }
 .pedago-presentation-viewer__nav button:hover { border-color: var(--lowdit-color-link); color: var(--lowdit-color-link); }
 .pedago-presentation-viewer__nav button:focus-visible { outline: 2px solid var(--lowdit-color-link); outline-offset: 2px; }
-.pedago-presentation-viewer__nav span { font-size: 0.85rem; color: var(--lowdit-color-text-muted); min-width: 4rem; text-align: center; }
-.pedago-presentation-viewer__nav a { font-size: 0.85rem; margin-left: auto; }
+.pedago-presentation-viewer__nav span { font-size: var(--lowdit-type-sm-1); color: var(--lowdit-color-text-muted); min-width: 4rem; text-align: center; }
+.pedago-presentation-viewer__nav a { font-size: var(--lowdit-type-sm-1); margin-left: auto; }
 
 /* Séquence scrolly (pilote MOOC statique) */
 .pedago-scrolly { margin: 1.75rem 0; }
@@ -359,7 +359,7 @@
 .pedago-scrolly__step:last-child { border-bottom: none; min-height: 0; padding-bottom: 0.5rem; }
 .pedago-scrolly--static .pedago-scrolly__step { min-height: 0; }
 .pedago-scrolly__step-title { margin: 0 0 0.5rem; font-size: 1.05rem; }
-.pedago-scrolly__step-body { font-size: 0.95rem; line-height: 1.55; }
+.pedago-scrolly__step-body { font-size: var(--lowdit-type-sm-3); line-height: 1.55; }
 .pedago-scrolly__step-body > :first-child { margin-top: 0; }
 .pedago-scrolly__step-body > :last-child { margin-bottom: 0; }
 @media print {
