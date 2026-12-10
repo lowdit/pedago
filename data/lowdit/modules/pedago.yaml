@@ -7,6 +7,7 @@ nom: pedago
 regions: [ouverture, corps, marge, liste]
 modeles:
   parcours:
+    libelle: Parcours
     # Pas de feuille de modèle : styles propres dans assets/css/pedago.css,
     # feuille de page ci-dessous.
     feuille: none
